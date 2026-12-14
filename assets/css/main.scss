@@ -41,12 +41,82 @@
     "vendor/font-awesome/brands",
     "vendor/magnific-popup/magnific-popup"
 ;
-// === custom layout overrides ===
-.page__inner {
-  max-width: 1200px !important;
-  width: 100%;
+// === Responsive academic profile layout ===
+// Keep the template's mobile layout; use more of the available desktop width.
+@media screen and (min-width: 925px) {
+  #main {
+    --profile-sidebar-width: 240px;
+    --profile-column-gap: 32px;
+    width: 100%;
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .masthead__inner-wrap {
+    width: 100%;
+    max-width: 1500px;
+  }
+
+  #main > .sidebar {
+    position: sticky;
+    top: calc(70px + 1rem);
+    float: left;
+    width: var(--profile-sidebar-width);
+    max-width: none;
+    height: auto;
+    max-height: calc(100vh - 100px);
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  // Reserve exactly the sidebar width and gap, not a second unused sidebar.
+  #main > .sidebar + .page,
+  #main > .sidebar + .archive {
+    float: right;
+    width: calc(100% - var(--profile-sidebar-width) - var(--profile-column-gap));
+    min-width: 0;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  #main > .sidebar + .page .page__inner-wrap,
+  #main > .sidebar + .page .page__content {
+    width: 100%;
+    max-width: none;
+  }
+
+  .sidebar .author__urls li {
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
 }
 
-.page__content {
-  max-width: 1000px !important;
+// Increase the profile column only as the screen has room for it.
+@media screen and (min-width: 1200px) {
+  #main {
+    --profile-sidebar-width: 280px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  #main {
+    --profile-sidebar-width: 320px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .sidebar .author__urls li.author__desktop {
+    display: flex;
+    align-items: baseline;
+  }
+
+  .sidebar .author__urls li.author__desktop > i {
+    flex: 0 0 auto;
+  }
 }
