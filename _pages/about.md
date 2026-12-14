@@ -1,11 +1,13 @@
 ---
 permalink: /
-title: "Yuhuan Lu (路玉欢)"
+title: "Yuhuan Lu"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
+
+*My Chinese name, 路玉欢, brings together three ideas: a path, jade, and joy.*
 
 I am a Postdoctoral Research Fellow in the Department of Radiology at Boston Children's Hospital and Harvard Medical School, working with [Dr. Davood Karimi](https://connects.catalyst.harvard.edu/Profiles/display/Person/178555){:target="_blank"}.
 
