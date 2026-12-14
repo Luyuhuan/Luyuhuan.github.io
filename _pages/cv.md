@@ -1,64 +1,25 @@
 ---
 layout: archive
-title: "CV"
+title: "Academic Background"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+  - /cv-json/
+  - /resume-json
 ---
 
-{% include base_path %}
+## Academic Appointment
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+- **Postdoctoral Research Fellow**, Department of Radiology, Boston Children's Hospital and Harvard Medical School, Boston, USA (September 2025–present).
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Education
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+- **Ph.D. in Computer Science and Technology**, Hunan University, China (2021–2025).
+- **Visiting Ph.D. Researcher**, Nanyang Technological University, Singapore (September 2023–September 2024).
+- **Master's Studies (Transferred to the Ph.D. Program)**, Hunan University, China (2020–2021).
+- **B.Eng. in Computer Science and Technology**, Hunan University, China (2016–2020).
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Publications
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+See [selected publications]({{ '/' | relative_url }}#selected-publications) on my homepage.

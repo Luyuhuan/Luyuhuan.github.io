@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Lu Yuhuan"
+title                    : "Yuhuan Lu"
 title_separator          : "-"
-name                     : &name "Lu Yuhuan"
-description              : &description "personal description"
+name                     : &name "Yuhuan Lu"
+description              : &description "Yuhuan Lu | Medical image analysis and fetal ultrasound and MRI"
 url                      : https://Luyuhuan.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Luyuhuan/Luyuhuan.github.io"
@@ -23,13 +23,13 @@ repository               : "Luyuhuan/Luyuhuan.github.io"
 author:
   # Biographic information
   avatar           : "lyh.jpg"
-  name             : "Lu Yuhuan"
+  name             : "Yuhuan Lu"
   pronouns         : # example: "she/her"  
-  bio              : "Focused on ultrasound cardiac image processing."
-  location         : "Changsha, China"
-  employer         : "Hunan University"
+  bio              : "Postdoctoral Research Fellow | Medical Imaging and Machine Learning"
+  location         : "Boston, MA, USA"
+  employer         : "Boston Children's Hospital / Harvard Medical School"
   uri              : # URL
-  email            : "hnuluyuhuan@hnu.edu.cn" 
+  email            : "Yuhuan.Lu@childrens.harvard.edu" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
@@ -45,7 +45,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/Luyuhuan"
+  github           : "Luyuhuan"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -184,6 +184,18 @@ exclude:
   - README
   - tmp
   - vendor
+  # Unused demonstration assets from the AcademicPages template.
+  - talkmap
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - talkmap.py
+  - markdown_generator
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
 keep_files:
   - .git
   - .svn
